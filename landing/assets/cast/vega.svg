@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<title>Вега</title>
+<ellipse cx="50" cy="96" rx="26" ry="3" fill-opacity=".0784"/>
+<path fill="#563ac4" d="M8 52Q8 14 50 12C78 11 93 28 93 58Q93 86 59 92Q8 95 8 52Z"/>
+<path fill="#8c79ff" d="M9 48Q12 11 50 10C80 8 94 33 91 58Q90 81 56 87Q11 87 9 48Z"/>
+<path fill="#a7f4fd" d="M34 13Q44 9 55 10L44 35L31 38ZM61 11L66 12L55 35L50 35Z"/>
+<path fill="#32266c" d="M18 58Q18 42 33 39Q71 30 88 39Q95 43 94 57Q93 76 68 78H45Q19 78 18 58Z"/>
+<path fill="#191d47" d="M19 54Q20 40 33 36Q70 27 88 36Q93 39 94 51Q95 70 68 72H45Q17 72 19 54Z"/>
+<path fill="#6de5ee" d="M27 48Q29 40 39 39L62 35Q31 43 27 48ZM20 63Q5 58 4 42L16 47L5 29Q18 29 27 38Q16 45 20 63Z"/>
+<path fill="#dbffff" d="M5 29Q18 29 27 38L24 41Z"/>
+<path fill="#ffe576" d="M81 18Q82 30 94 31Q82 32 81 44Q79 32 68 31Q79 30 81 18Z"/>
+<g fill="#e4ffff"><rect x="36.5" y="44" width="9" height="20" rx="4.4955"/><rect x="62.5" y="44" width="9" height="20" rx="4.4955"/></g>
+</svg>

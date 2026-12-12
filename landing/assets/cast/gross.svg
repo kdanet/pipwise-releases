@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<title>Гросс</title>
+<ellipse cx="50" cy="96" rx="26" ry="3" fill-opacity=".0784"/>
+<path fill="#24264a" d="M50 14C77 14 92 36 92 59C92 81 74 92 50 92C26 92 8 81 8 59C8 36 23 14 50 14Z"/>
+<path fill="#f5c84c" d="M37 17L40 5L50 12L60 5L63 17Z"/>
+<g fill="#ffffff"><rect x="32.5" y="45" width="9" height="20" rx="4.4955"/><rect x="58.5" y="45" width="9" height="20" rx="4.4955"/></g>
+</svg>

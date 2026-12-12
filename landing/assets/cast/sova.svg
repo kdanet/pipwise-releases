@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<title>Сова</title>
+<ellipse cx="50" cy="96" rx="26" ry="3" fill-opacity=".0784"/>
+<path fill="#6541a4" d="M15 34Q11 25 12 10Q24 11 34 18Q50 13 66 18Q76 11 88 10Q89 25 85 34C105 70 79 93 50 93C21 93 -5 70 15 34Z"/>
+<path fill="#a47aee" d="M15 34L12 10Q26 12 34 19Q50 13 66 19Q74 12 88 10L85 34Q90 58 78 75Q66 88 50 88Q34 88 22 75Q10 58 15 34Z"/>
+<path fill="#7249b4" d="M20 20L33 26L20 31ZM80 20L67 26L80 31ZM40 73L50 77L60 73Q50 89 40 73Z"/>
+<path fill="#fff0cc" d="M50 38C37 23 13 32 13 50C13 71 35 76 50 63C65 76 87 71 87 50C87 32 63 23 50 38Z"/>
+<path fill="#ffac2d" d="M43 60Q50 54 57 60L52 68Q50 71 48 68Z"/>
+<g fill="#2b1c47"><rect x="28.5" y="41" width="9" height="20" rx="4.4955"/><rect x="62.5" y="41" width="9" height="20" rx="4.4955"/></g>
+</svg>

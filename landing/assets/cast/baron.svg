@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<title>Барон</title>
+<ellipse cx="50" cy="96" rx="26" ry="3" fill-opacity=".0784"/>
+<path fill="#7f204b" d="M9 56Q9 23 50 23Q91 23 91 56Q91 93 50 93Q9 93 9 56Z"/>
+<path fill="#b33961" d="M9 53Q9 20 50 20Q91 20 91 53Q91 87 50 87Q9 87 9 53Z"/>
+<path fill="#282547" d="M25 33L21 13Q20 8 26 8L60 5Q65 5 65 10V30ZM12 30L74 24Q82 24 81 30Q81 36 69 36L17 40Q8 40 8 35Q8 31 12 30Z"/>
+<path fill="#514976" d="M27 13L35 12L36 25L29 26Z"/>
+<path fill="#ffbc41" d="M23 23L65 19V25L25 29Z"/>
+<path fill="#fdd580" d="M74 63Q87 72 90 59Q95 77 72 65Z"/>
+<path fill="#fdd580" d="M48 53A16 16 0 1 0 80 53A16 16 0 1 0 48 53ZM51 53A13 13 0 1 1 77 53A13 13 0 1 1 51 53Z"/>
+<path fill="#fff0d0" d="M50 71C42 62 35 77 26 70Q32 86 50 77Q68 86 74 70C65 77 58 62 50 71Z"/>
+<g fill="#fff3d2"><rect x="31.5" y="43" width="9" height="20" rx="4.4955"/><rect x="59.5" y="43" width="9" height="20" rx="4.4955"/></g>
+</svg>

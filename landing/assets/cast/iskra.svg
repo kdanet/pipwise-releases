@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<title>Искра</title>
+<ellipse cx="50" cy="96" rx="26" ry="3" fill-opacity=".0784"/>
+<path fill="#e83257" d="M12 57Q13 42 25 31Q23 41 34 41C29 22 53 21 48 5Q70 11 72 36Q80 34 81 24C104 69 81 93 50 93Q11 92 12 57Z"/>
+<path fill="#ff8444" d="M17 60Q19 47 26 43Q31 50 38 47C33 31 56 27 55 15Q68 27 63 46Q75 46 80 37C97 73 70 90 50 90Q17 89 17 60Z"/>
+<path fill="#ffd665" d="M24 65Q24 53 34 48L42 49Q43 42 54 36Q52 47 64 48Q76 49 76 65Q74 85 50 85Q26 85 24 65Z"/>
+<path fill="#ff9636" d="M25 24Q18 12 35 9Q36 20 25 24Z"/>
+<g fill="#57192d"><rect x="32.5" y="51" width="9" height="20" rx="4.4955"/><rect x="58.5" y="51" width="9" height="20" rx="4.4955"/></g>
+</svg>

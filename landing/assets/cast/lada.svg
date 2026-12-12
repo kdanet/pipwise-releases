@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<title>Лада</title>
+<ellipse cx="50" cy="96" rx="26" ry="3" fill-opacity=".0784"/>
+<path fill="#118674" d="M12 28Q12 21 19 20L46 12Q50 11 54 12L81 20Q88 21 88 28V45Q88 78 54 92Q50 94 46 92Q12 78 12 45Z"/>
+<path fill="#4dd6b4" d="M12 26Q12 19 19 18L46 10Q50 9 54 10L81 18Q88 19 88 26V41Q88 72 54 86Q50 88 46 86Q12 72 12 41Z"/>
+<path fill="#aaffdf" d="M19 26L50 17L81 26V42Q81 68 50 81Q19 68 19 42ZM23 29V42Q23 65 50 77Q77 65 77 42V29L50 21Z"/>
+<path fill="#229d87" d="M66 35Q56 35 57 26Q58 19 66 20Q73 10 83 19Q90 21 88 31Q85 42 75 39Q68 43 66 35Z"/>
+<path fill="#fffbdf" stroke="#229d87" stroke-width="2" d="M65 18C58 7 75 1 77 13C84 3 97 16 86 22C99 26 88 42 80 32C80 45 61 40 67 29C54 33 53 15 65 18Z"/>
+<path fill="#ffb72b" d="M68 23A6 6 0 1 0 80 23A6 6 0 1 0 68 23Z"/>
+<g fill="#083d3a"><rect x="32.5" y="39" width="9" height="20" rx="4.4955"/><rect x="58.5" y="39" width="9" height="20" rx="4.4955"/></g>
+</svg>

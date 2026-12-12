@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f3f2ff">
+  <title>Pipwise — короткие и длинные нарды для Android и Fold</title>
+  <meta name="description" content="Играйте в нарды вдвоём или против ботов. Пройдите 70 уроков, разберите свои ходы и выиграйте два кубка. Для смартфонов и складных устройств на Android 12 и новее.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Pipwise — нарды от азов до турниров">
+  <meta property="og:description" content="Короткие и длинные нарды, 70 уроков и два турнира. На Android и Fold, даже без интернета.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/onest.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <noscript>
+    <style>
+      #toggle, .slide-controls, .lens, .modes, .mini-game, .cast { display: none }
+      .rival-info { margin-top: 2rem }
+    </style>
+  </noscript>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6.7 5.6c0-1.3 1.3-2 2.4-1.4l11 6.4c1.1.7 1.1 2.1 0 2.8l-11 6.4c-1.1.6-2.4-.1-2.4-1.4Z" stroke="none" fill="currentColor"/></symbol>
+  <symbol id="android" viewBox="0 0 24 24"><path d="m5.6 5 2.2 3.5M18.4 5l-2.2 3.5" stroke-width="1.5"/><path fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0ZM6 13.6a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0m9.8 0a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+  <symbol id="zoom" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><rect x="2" y="3.5" width="20" height="17" rx="2.5"/><path d="M12 4v16m4.5-13h1"/></symbol>
+  <symbol id="table" viewBox="0 0 24 24"><path d="M4 14V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9l2 4q1 2-1.5 2h-17Q1 20 2 18ZM4 14h16M11 17h2"/></symbol>
+  <symbol id="star" viewBox="0 0 32 32"><path fill="currentColor" d="M16 0C18 11 21 14 32 16 21 18 18 21 16 32 14 21 11 18 0 16 11 14 14 11 16 0Z"/></symbol>
+</svg>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<div id="top">
+  <header class="wrap mast">
+    <a class="brand" href="#top" aria-label="Pipwise, в начало"><img src="assets/icon.svg" alt="" width="40" height="40">Pipwise</a>
+    <nav id="nav" aria-label="Разделы">
+      <a href="#game">Игра</a>
+      <a href="#course">Обучение</a>
+      <a href="#cup">Турниры</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="btn small" href="downloads/Pipwise.apk" download aria-label="Скачать APK Pipwise, тестовая версия"><svg class="icon"><use href="#download"/></svg>Скачать APK</a>
+    <button id="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню"><svg class="icon"><use href="#menu"/></svg></button>
+  </header>
+  </div><main id="main"><div class="intro">
+  <section class="hero wrap" aria-labelledby="title">
+    <div class="hero-copy">
+      <h1 id="title">Нарды от&nbsp;азов<br><span>до&nbsp;турниров<svg viewBox="0 0 421 23" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18 Q175 -9 415 14" fill="none" stroke="#ffad36" stroke-linecap="round" stroke-width="8"/></svg></span></h1>
+      <p>Короткие и&nbsp;длинные нарды для Android. Учитесь с&nbsp;Пипом, играйте вдвоём и&nbsp;сражайтесь за&nbsp;кубок Гросса.</p>
+      <div class="actions">
+        <a class="btn" href="downloads/Pipwise.apk" download><svg class="icon"><use href="#download"/></svg>Скачать APK</a>
+        <a class="watch" href="assets/play.mp4" data-video><span><svg class="icon"><use href="#play"/></svg></span>Смотреть видео</a>
+      </div>
+      <div class="version"><svg class="icon"><use href="#android"/></svg>Android 12+ <i></i> Тестовая версия 0.1.0 <i></i> 5,3 МБ</div>
+    </div>
+    <div class="showcase" aria-label="Экраны приложения" role="group">
+      <div class="space">
+        <div class="orbit" aria-hidden="true"></div>
+        <div class="orbit two" aria-hidden="true"></div>
+        <svg class="spark one" aria-hidden="true"><use href="#star"/></svg>
+        <svg class="spark pair" aria-hidden="true"><use href="#star"/></svg>
+        <svg class="spark right" aria-hidden="true"><use href="#star"/></svg>
+        <svg class="spark low" aria-hidden="true"><use href="#star"/></svg>
+        <div class="float coin"><img src="assets/blue.png" alt=""></div>
+        <div class="float white-coin"><img src="assets/pearl.png" alt=""></div>
+        <div class="hardware">
+          <a class="device" id="hero-shot" href="shots/board.png" data-zoom aria-label="Увеличить снимок партии">
+            <span class="key"></span>
+            <span class="screen">
+              <img src="shots/board.png" width="1011" height="1185" alt="Партия с Искрой на стандартной доске Pipwise" fetchpriority="high">
+            </span>
+          </a>
+        </div>
+        <div class="float dice-white"><img src="assets/ivory.png" alt=""></div>
+        <div class="float dice-orange"><img src="assets/coral.png" alt=""></div>
+      </div>
+      <div class="slide-controls" role="group" aria-label="Выбрать экран приложения">
+        <button type="button" class="slide-nav prev" aria-label="Предыдущий экран"><svg class="icon"><use href="#arrow"/></svg></button>
+        <span class="slide-name" aria-live="polite">Партия</span>
+        <button type="button" class="slide-nav next" aria-label="Следующий экран"><svg class="icon"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+</div>
+  <section class="game wrap split" id="game" aria-labelledby="game-title">
+    <div class="form-factors" id="postures" data-mode="fold">
+      <a href="shots/fold.png" data-zoom class="frame" aria-label="Увеличить снимок приложения">
+        <img src="shots/fold.png" alt="Доска слева и подсказки справа на раскрытом Fold" loading="lazy">
+      </a>
+      <button type="button" class="lens" aria-label="Увеличить экран"><svg class="icon"><use href="#zoom"/></svg></button>
+    </div>
+    <div class="game-copy">
+      <h2 id="game-title">Одна партия<br> на&nbsp;любом экране</h2>
+      <p>Играйте на&nbsp;обычном смартфоне или на&nbsp;Fold. Складной экран можно раскрыть прямо во&nbsp;время партии. Позиция и&nbsp;счёт сохранятся.</p>
+      <div class="modes" role="group" aria-label="Посмотреть режимы экрана">
+        <button type="button" data-mode="phone" aria-pressed="false" aria-controls="postures">
+          <svg class="icon"><use href="#phone"/></svg>
+          <span>Телефон<small>Вертикальная доска и&nbsp;кнопки под рукой.</small></span>
+        </button>
+        <button type="button" data-mode="fold" aria-pressed="true" aria-controls="postures">
+          <svg class="icon"><use href="#book"/></svg>
+          <span>Раскрытый Fold<small>Слева доска, справа счёт, кости и&nbsp;подсказки Пипа.</small></span>
+        </button>
+        <button type="button" data-mode="table" aria-pressed="false" aria-controls="postures">
+          <svg class="icon"><use href="#table"/></svg>
+          <span>Режим «Стол»<small>Доска над сгибом, управление на&nbsp;нижней половине.</small></span>
+        </button>
+      </div>
+      <noscript>
+        <a class="text-link" href="shots/phone.png">Телефон</a> ·
+        <a class="text-link" href="shots/table.png">Режим «Стол»</a>
+      </noscript>
+    </div>
+  </section>
+
+  <section id="course" class="course" aria-labelledby="course-title">
+    <div class="wrap split">
+      <div class="lesson-copy">
+        <h2 id="course-title">А как бы<br> вы сходили?</h2>
+        <p>Пип научит читать доску, выходить из&nbsp;блока и&nbsp;считать риск. В&nbsp;курсе 70&nbsp;уроков и&nbsp;154&nbsp;задания, от&nbsp;первых бросков до&nbsp;игры с&nbsp;кубом удвоения.</p>
+        <p>После партии сравните свой ход с&nbsp;советом Гросса. Сложные позиции можно разыграть заново.</p>
+        <a class="text-link" href="shots/review.png" data-zoom>Посмотреть разбор<svg class="icon"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="mini" role="group" aria-label="Задание для коротких нард">
+        <div class="problem">
+          <img src="assets/pip.png" loading="lazy" alt="Пип" width="74" height="74">
+          <div class="tip"><b>Выпало 3 и 1.</b> На&nbsp;какой пункт можно поставить обе белые шашки с&nbsp;8&nbsp;и&nbsp;6?</div>
+        </div>
+        <div class="mini-game">
+          <div class="points" role="group" aria-label="Выберите пункт от восьмого до первого">
+            <button aria-label="Пункт 8" value="8">8</button>
+            <button aria-label="Пункт 7" value="7">7</button>
+            <button aria-label="Пункт 6" value="6">6</button>
+            <button aria-label="Пункт 5" value="5">5</button>
+            <button aria-label="Пункт 4" value="4">4</button>
+            <button aria-label="Пункт 3" value="3">3</button>
+            <button aria-label="Пункт 2" value="2">2</button>
+            <button aria-label="Пункт 1" value="1">1</button>
+            <div class="stack p8"><i></i><i></i><i class="movable"></i></div>
+            <div class="stack p6"><i></i><i></i><i></i><i></i><i class="movable"></i></div>
+            <div class="stack p1"><i></i><i></i></div>
+          </div>
+          <div class="feedback">
+            <span role="status" id="answer">Выберите пункт на доске</span>
+            <button type="button" id="hint">Подсказка</button>
+          </div>
+        </div>
+        <noscript>Ответ — пятый пункт. Сыграйте 8/5 и 6/5, чтобы закрыть его.</noscript>
+      </div>
+    </div>
+  </section>
+
+  <section class="cup" id="cup" aria-labelledby="cup-title">
+    <div class="wrap">
+      <div class="cup-intro">
+        <div>
+          <h2 id="cup-title">Путь к&nbsp;Гроссу<img src="assets/cast/trophy.svg" alt="" loading="lazy"></h2>
+          <p>Выиграйте два турнира по&nbsp;восемь участников. В&nbsp;финальном матче наберите три очка раньше Гросса. Если проиграете, можно повторить раунд.</p>
+        </div>
+        <div class="cup-links">
+          <a href="shots/book.png" data-zoom class="text-link">Турнирная сетка<svg class="icon"><use href="#zoom"/></svg></a>
+          <a href="shots/medals.png" data-zoom class="text-link">12 достижений<svg class="icon"><use href="#zoom"/></svg></a>
+        </div>
+      </div>
+      <div class="cast" role="group" aria-label="Выберите соперника, чтобы узнать его стиль">
+        <button type="button" aria-pressed="true" data-id="kubik"><img src="assets/cast/kubik.svg" alt="" loading="lazy">Кубик</button>
+        <button type="button" aria-pressed="false" data-id="lada"><img src="assets/cast/lada.svg" alt="" loading="lazy">Лада</button>
+        <button type="button" aria-pressed="false" data-id="yar"><img src="assets/cast/yar.svg" alt="" loading="lazy">Яр</button>
+        <button type="button" aria-pressed="false" data-id="sova"><img src="assets/cast/sova.svg" alt="" loading="lazy">Сова</button>
+        <button type="button" aria-pressed="false" data-id="rif"><img src="assets/cast/rif.svg" alt="" loading="lazy">Риф</button>
+        <button type="button" aria-pressed="false" data-id="iskra"><img src="assets/cast/iskra.svg" alt="" loading="lazy">Искра</button>
+        <button type="button" aria-pressed="false" data-id="vega"><img src="assets/cast/vega.svg" alt="" loading="lazy">Вега</button>
+        <button type="button" aria-pressed="false" data-id="baron"><img src="assets/cast/baron.svg" alt="" loading="lazy">Барон</button>
+        <button type="button" aria-pressed="false" data-id="gross"><img src="assets/cast/gross.svg" alt="" loading="lazy">Гросс</button>
+      </div>
+      <div class="rival-info" aria-live="polite" aria-atomic="true">
+        <div><h3>Кубик</h3><blockquote>«Ставлю на удачу. Она мне должна!»</blockquote></div>
+        <p>Кубик любит рисковать. Занимайте пункты, которые он освобождает.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Вопросы<br> и&nbsp;ответы</h2>
+    <div>
+      <details id="install">
+        <summary>Как установить Pipwise?</summary>
+        <p>Понадобится Android 12 или новее. Скачайте <a href="downloads/Pipwise.apk" download>тестовый APK</a> на смартфон и&nbsp;откройте его из&nbsp;папки «Загрузки». Если Android запросит разрешение на&nbsp;установку, проверьте источник файла и&nbsp;следуйте подсказкам системы. После установки разрешение можно отключить.</p>
+      </details>
+      <details>
+        <summary>Нужен складной смартфон?</summary>
+        <p>Подойдёт и&nbsp;обычный Android-смартфон. На&nbsp;складных моделях доступны дополнительные варианты компоновки. Для автоматического режима «Стол» в&nbsp;спокойной теме включите его в&nbsp;профиле.</p>
+      </details>
+      <details>
+        <summary>Можно ли играть без интернета?</summary>
+        <p>Да. Партии с&nbsp;ботами, уроки и&nbsp;турниры работают без сети и&nbsp;регистрации. Подключение внешних ИИ-моделей для подсказок необязательно. При их использовании вопрос и&nbsp;позиция могут передаваться выбранному сервису.</p>
+      </details>
+      <details>
+        <summary>Как сыграть с другом?</summary>
+        <p>На&nbsp;вкладке «Играть» выберите «Друг рядом» и&nbsp;ходите по&nbsp;очереди на&nbsp;одном устройстве. Турниры в&nbsp;кампании рассчитаны на&nbsp;игру против компьютера.</p>
+      </details>
+      <details>
+        <summary>Где хранится мой прогресс?</summary>
+        <p>На вашем устройстве. В&nbsp;профиле можно сохранить копию прогресса и&nbsp;перенести её на&nbsp;другой телефон. В&nbsp;копию входят курс, статистика, достижения и&nbsp;этапы кампании. История партий и&nbsp;незаконченные матчи остаются на&nbsp;старом устройстве.</p>
+      </details>
+    </div>
+  </section>
+  <section class="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <img class="end-pip" src="assets/pip.png" loading="lazy" alt="">
+      <svg class="spark" aria-hidden="true"><use href="#star"/></svg>
+      <div>
+        <h2 id="download-title">Ваш ход!</h2>
+        <p>Тестовая версия 0.1.0 · Android 12+ · 5,3 МБ</p>
+      </div>
+      <a class="btn" href="downloads/Pipwise.apk" download><svg class="icon"><use href="#download"/></svg>Скачать APK</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#top" aria-label="Pipwise, в начало"><img src="assets/icon.svg" alt="" width="34" height="34">Pipwise</a>
+  <a href="#install">Установка</a>
+  <a href="assets/OFL.txt">Лицензии шрифтов</a>
+  <a href="#top" class="go-up">Наверх<svg class="icon"><use href="#arrow"/></svg></a>
+</footer>
+<dialog id="viewer" aria-labelledby="media-title">
+  <div class="media-tools">
+    <strong id="media-title">Pipwise</strong>
+    <button aria-label="Закрыть" autofocus><svg class="icon"><use href="#close"/></svg></button>
+  </div>
+  <div class="media-content"></div>
+</dialog>
+</body>
+</html>

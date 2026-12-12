@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<title>Риф</title>
+<ellipse cx="50" cy="96" rx="26" ry="3" fill-opacity=".0784"/>
+<path fill="#193980" d="M8 54H92V72Q92 93 50 93Q8 93 8 72Z"/>
+<path fill="#469bf8" d="M8 60H92V65Q92 83 50 83Q8 83 8 65Z"/>
+<path fill="#1b58bb" d="M8 53H92V61Q92 79 50 79Q8 79 8 61Z"/>
+<path fill="#2678df" d="M8 54C8 37 24 29 30 22C43 7 67 4 78 19Q60 17 62 32Q92 36 92 54Q92 73 50 73Q8 73 8 54Z"/>
+<path fill="#57d5ed" d="M10 43C15 28 24 28 31 19C45 3 71 5 78 19Q66 15 58 24C53 31 57 35 64 38Q53 41 44 34Q31 43 22 37Z"/>
+<path fill="#d7faff" d="M17 33C24 21 39 7 54 7Q70 6 78 19Q65 12 53 19Q44 26 39 21Q36 30 28 28Z"/>
+<path fill="#8deaff" d="M74 29A5 5 0 1 0 84 29A5 5 0 1 0 74 29ZM85 18A3 3 0 1 0 91 18A3 3 0 1 0 85 18Z"/>
+<g fill="#ffffff"><rect x="32.5" y="45" width="9" height="20" rx="4.4955"/><rect x="58.5" y="45" width="9" height="20" rx="4.4955"/></g>
+</svg>

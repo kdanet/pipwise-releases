@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<title>Яр</title>
+<ellipse cx="50" cy="96" rx="26" ry="3" fill-opacity=".0784"/>
+<path fill="#d2333d" d="M25 36Q6 30 4 55L13 52L16 60Q26 52 25 36Z"/>
+<path fill="#ff5e43" d="M27 38Q15 43 1 26L11 25L9 16Q26 19 27 38Z"/>
+<path fill="#e68b1b" d="M11 53A40 40 0 1 0 91 53A40 40 0 1 0 11 53Z"/>
+<path fill="#ffc83c" d="M11 49A40 39 0 1 0 91 49A40 39 0 1 0 11 49Z"/>
+<path fill="#ffea92" d="M27 27Q39 11 57 15Q60 17 57 20Q39 20 29 31Z"/>
+<path fill="#cc3036" d="M11 44L17 31L85 28Q90 34 91 43Q50 35 11 47Z"/>
+<path fill="#ff5444" d="M11 34Q11 30 16 29Q48 18 84 25Q89 26 91 38Q51 31 10 44Z"/>
+<path fill="#fff6da" d="M55 23L62 23L69 30L63 36L56 36L62 30Z"/>
+<g fill="#472514"><rect x="32.5" y="46" width="9" height="20" rx="4.4955"/><rect x="58.5" y="46" width="9" height="20" rx="4.4955"/></g>
+</svg>

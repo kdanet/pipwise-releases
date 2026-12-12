@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<title>Кубик</title>
+<ellipse cx="50" cy="96" rx="26" ry="3" fill-opacity=".0784"/>
+<path fill="#ff7a59" d="M32 12L68 12Q88 12 88 32L88 70Q88 90 68 90L32 90Q12 90 12 70L12 32Q12 12 32 12Z"/>
+<circle cx="77" cy="23" r="3.4" fill="#ffffff" fill-opacity="0.6"/>
+<circle cx="23" cy="79" r="3.4" fill="#ffffff" fill-opacity="0.6"/>
+<g fill="#2a1410"><rect x="33.5" y="41" width="9" height="20" rx="4.4955"/><rect x="57.5" y="41" width="9" height="20" rx="4.4955"/></g>
+</svg>
